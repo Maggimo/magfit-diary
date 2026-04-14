@@ -51,19 +51,22 @@ export const CategorySelector = ({
               transition={{ duration: 0.2, ease: "easeInOut" }}
               style={{ overflow: "hidden" }}
             >
-              <CommandList className={"max-h-40"}>
+              <CommandList className={"max-h-40 overflow-y-scroll"}>
                 <CommandEmpty>Ничего не найдено</CommandEmpty>
                 <CommandGroup heading="Категории">
-                  {allExercises.map((group) => (
-                    <CommandItem
-                      onSelect={() =>
-                        onSelect(() => onValueChange(group.category))
-                      }
-                      key={group.category}
-                    >
-                      {group.category}
-                    </CommandItem>
-                  ))}
+                  {allExercises.map((group) => {
+                    console.log(group.category);
+                    return (
+                      <CommandItem
+                        onSelect={() =>
+                          onSelect(() => onValueChange(group.category))
+                        }
+                        key={group.category}
+                      >
+                        {group.category}
+                      </CommandItem>
+                    );
+                  })}
                 </CommandGroup>
               </CommandList>
             </motion.div>

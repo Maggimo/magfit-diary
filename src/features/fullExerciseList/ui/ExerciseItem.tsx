@@ -2,7 +2,8 @@ import { Dumbbell, Trash2 } from "lucide-react";
 import { Checkbox } from "@/shared/ui/shadCNComponents/ui/checkbox";
 import { Button } from "@/shared/ui/shadCNComponents/ui/button";
 import { CommandItem } from "@/shared/ui/shadCNComponents/ui/command";
-import { RadioGroupItem } from "../../../shared/ui/shadCNComponents/ui/radio-group.tsx";
+import { categoryIcon } from "@/shared/config";
+import { RadioGroupItem } from "@/shared/ui/shadCNComponents/ui/radio-group.tsx";
 
 interface ExerciseItemProps {
   name: string;
@@ -30,6 +31,7 @@ export const ExerciseItem = ({
       onSelect={onSelect}
     >
       <div className={"flex gap-2 items-center overflow-hidden"}>
+        <img src={categoryIcon[category]} alt={category} className="h-6 w-6" />
         <Dumbbell className="text-muted-foreground" />
         <span className="text-base overflow-hidden truncate font-medium">
           {name}

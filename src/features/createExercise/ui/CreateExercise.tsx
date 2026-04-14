@@ -96,6 +96,7 @@ export const CreateExercise = ({ open, onOpenChange }: CreateExerciseProps) => {
               Название упражнения
             </label>
             <Input
+              aria-label='Название упражнения'
               id="exercise-name"
               placeholder="Например: Жим лежа"
               value={newExercise.name}

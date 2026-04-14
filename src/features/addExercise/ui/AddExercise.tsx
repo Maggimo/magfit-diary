@@ -58,14 +58,14 @@ export const AddExercise = () => {
         <DrawerTrigger asChild>
           <Button
             variant="outline"
-            className="text-xl justify-center w-full p-6 border-1 border-black rounded-xl bg-white hover:bg-gray-50 text-black"
+            className="text-xl justify-center w-full p-6 border border-black rounded-xl bg-white hover:bg-gray-50 text-black"
             onClick={() => setDrawerOpen(true)}
           >
             Добавить тренировку
           </Button>
         </DrawerTrigger>
         <DrawerContent className="grid grid-rows-[auto_1fr_auto] h-[100dvh] overflow-hidden">
-          <div className="flex-shrink-0">
+          <div className="shrink-0">
             <DrawerHeader>
               <DrawerTitle
                 className={"text-2xl w-full flex justify-between items-center"}
